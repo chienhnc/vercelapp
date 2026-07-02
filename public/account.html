@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hồ sơ và STK</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand"><div class="brand-mark"></div><div>XepKeo <small>S10 • /account</small></div></div>
+        <nav class="nav">
+          <a href="./auth.html">Auth</a><a class="active" href="./account.html">Account</a><a href="./dashboard.html">Dashboard</a>
+        </nav>
+      </header>
+      <div class="grid-2">
+        <section class="panel">
+          <h1 class="title">Hồ sơ cá nhân</h1>
+          <div class="member-row" style="margin-bottom: 20px"><div class="avatar" style="width:64px;height:64px">K</div><div><strong>Khánh</strong><p class="meta">registered • locale vi</p></div></div>
+          <div class="form-grid">
+            <div class="field"><label>Tên hiển thị</label><input value="Khánh" /></div>
+            <div class="field"><label>Avatar URL</label><input value="avatar-khanh.png" /></div>
+            <div class="field full"><label>Bio ngắn</label><textarea>Hay đứng ra ứng tiền nhưng không muốn chase bạn bè.</textarea></div>
+          </div>
+        </section>
+        <section class="panel">
+          <div class="section-head">
+            <h2>Phương thức nhận tiền</h2>
+            <button class="button lime">+ Thêm STK</button>
+          </div>
+          <div class="stack">
+            <div class="round-card">
+              <div class="row-between"><strong>Vietcombank • mặc định</strong><span class="chip hot">Default</span></div>
+              <p>1048 888 999 • KHANH NGUYEN</p>
+            </div>
+            <div class="round-card">
+              <div class="row-between"><strong>QR upload</strong><span class="chip">PNG</span></div>
+              <p>vietqr-khanh.png • dùng khi cần gửi ảnh trực tiếp qua mail hoặc chat.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </body>
+  </html>

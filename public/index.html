@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XepKeo UI Prototype</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark"></div>
+          <div>
+            XepKeo
+            <small>Prototype Phase 1</small>
+          </div>
+        </div>
+        <nav class="nav">
+          <a class="active" href="./index.html">S1 Home</a>
+          <a href="./keo-new.html">S2 Create</a>
+          <a href="./keo-detail.html">S3 RSVP</a>
+          <a href="./keo-rounds.html">S5 Split</a>
+          <a href="./keo-settlements.html">S6 Debt</a>
+          <a href="./keo-result.html">S8 Share</a>
+          <a href="./auth.html">S9 Auth</a>
+          <a href="./account.html">S10 Account</a>
+          <a href="./dashboard.html">S11 Dashboard</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-grid">
+          <div>
+            <div class="badge">Mobile-first • Serverless • Gen Z vibe</div>
+            <h1 class="headline">Tạo kèo cực nhanh. Chốt bill cực gọn.</h1>
+            <p>
+              Bộ giao diện HTML này bám theo spec XepKeo Phase 1: tạo kèo, điểm danh theo từng tăng, chia tiền,
+              công nợ, QR thanh toán, share card và quản lý hồ sơ.
+            </p>
+            <div class="cta-row">
+              <a class="button primary" href="./keo-new.html">Tạo kèo mới</a>
+              <a class="button soft" href="./dashboard.html">Xem dashboard</a>
+            </div>
+          </div>
+          <div class="mock-phone">
+            <div class="phone-screen">
+              <div class="row-between">
+                <strong>Tối nay kéo gì?</strong>
+                <span class="pill active">Live</span>
+              </div>
+              <div class="phone-card">
+                <div class="meta">19:30 • Sài Gòn</div>
+                <h3 style="margin: 8px 0 6px">Cafe mở màn, lẩu chốt bill</h3>
+                <div class="progress"><span></span></div>
+                <p>16 người đã phản hồi. 3 tăng đang mở điểm danh.</p>
+              </div>
+              <div class="phone-card">
+                <div class="meta">Round 2</div>
+                <strong style="font-size: 28px">412.000đ / người</strong>
+                <p>Đã tối ưu còn 5 giao dịch. Thanh toán bằng VietQR trong 10 giây.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid-4" style="margin-top: 22px">
+        <div class="metric">
+          <h3>S1 • Trang chủ</h3>
+          <strong>01</strong>
+          <p>Hero, CTA tạo kèo, kèo gần đây, lối vào dashboard.</p>
+        </div>
+        <div class="metric">
+          <h3>S3 • Điểm danh</h3>
+          <strong>03</strong>
+          <p>Từng tăng có 3 trạng thái rõ ràng: đi, muộn, không đi.</p>
+        </div>
+        <div class="metric">
+          <h3>S6 • Công nợ</h3>
+          <strong>05</strong>
+          <p>Bảng ai trả ai, QR trượt lên từ cạnh dưới để thao tác nhanh.</p>
+        </div>
+        <div class="metric">
+          <h3>S8 • Share Card</h3>
+          <strong>1200×630</strong>
+          <p>Card có thể dùng làm preview gửi Zalo/Messenger.</p>
+        </div>
+      </section>
+
+      <section class="grid-2" style="margin-top: 22px">
+        <div class="panel">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">S1 / Home</div>
+              <h2>Recent kèo</h2>
+            </div>
+            <a class="button lime" href="./keo-new.html">+ Tạo kèo</a>
+          </div>
+          <div class="stack">
+            <div class="round-card">
+              <div class="row-between">
+                <strong>After work ở quận 1</strong>
+                <span class="chip hot">Đang mở</span>
+              </div>
+              <p>18 người • 3 tăng • 19:30 hôm nay</p>
+              <div class="button-row">
+                <a class="button soft" href="./keo-detail.html">Vào kèo</a>
+                <a class="button soft" href="./keo-settlements.html">Kết quả</a>
+              </div>
+            </div>
+            <div class="round-card">
+              <div class="row-between">
+                <strong>Sinh nhật Linh</strong>
+                <span class="chip">Đã đóng</span>
+              </div>
+              <p>11 người • 2 tăng • 1,8 triệu đã tất toán</p>
+              <div class="button-row">
+                <a class="button soft" href="./keo-result.html">Share card</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Route map</div>
+              <h2>Danh sách màn hình</h2>
+            </div>
+          </div>
+          <div class="stack">
+            <div class="route-box">`/` • Trang chủ / tạo kèo</div>
+            <div class="route-box">`/keo/new` • Form tạo kèo</div>
+            <div class="route-box">`/keo/[invite_code]` • Chi tiết kèo / điểm danh + modal guest</div>
+            <div class="route-box">`/keo/[invite_code]/rounds` • Chia tiền theo tăng</div>
+            <div class="route-box">`/keo/[invite_code]/settlements` • Công nợ + QR</div>
+            <div class="route-box">`/keo/[invite_code]/result` • Share card công khai</div>
+            <div class="route-box">`/auth`, `/account`, `/dashboard`</div>
+          </div>
+        </div>
+      </section>
+      <p class="footer-note">Prototype tĩnh, nội dung là dữ liệu mẫu để chốt UI direction và flow trước khi code app thật.</p>
+    </div>
+  </body>
+  </html>

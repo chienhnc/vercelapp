@@ -1,0 +1,10 @@
+{
+  "name": "xepkeo-vercel-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Static Vercel-ready prototype for XepKeo Phase 1 flows.",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}

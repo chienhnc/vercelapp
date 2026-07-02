@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand"><div class="brand-mark"></div><div>XepKeo <small>S11 • /dashboard</small></div></div>
+        <nav class="nav">
+          <a href="./index.html">Home</a><a href="./account.html">Account</a><a class="active" href="./dashboard.html">Dashboard</a>
+        </nav>
+      </header>
+
+      <section class="panel">
+        <div class="section-head">
+          <div>
+            <div class="badge">My parties</div>
+            <h1 class="title">Kèo đang mở và đã đóng</h1>
+          </div>
+          <a class="button primary" href="./keo-new.html">+ Tạo kèo mới</a>
+        </div>
+        <div class="dashboard-grid">
+          <div class="metric"><h3>Đang mở</h3><strong>4</strong><p>Kèo còn có thể điểm danh hoặc chỉnh bill.</p></div>
+          <div class="metric"><h3>Đã đóng</h3><strong>12</strong><p>Kèo đã sinh settlements hoặc share card.</p></div>
+          <div class="metric"><h3>Đang chờ nhận</h3><strong>3</strong><p>Còn giao dịch status = 1.</p></div>
+          <div class="metric"><h3>Tổng đã ứng</h3><strong>14,2M</strong><p>Cho cảm giác dashboard mang tính tài chính cá nhân nhẹ.</p></div>
+        </div>
+      </section>
+
+      <section class="grid-2" style="margin-top: 22px">
+        <div class="panel">
+          <h2>Kèo đang mở</h2>
+          <div class="stack">
+            <div class="round-card"><div class="row-between"><strong>Office Friday Drift</strong><span class="chip hot">Open</span></div><p>8 người • 2 tăng • còn 3 người chưa RSVP</p></div>
+            <div class="round-card"><div class="row-between"><strong>Sinh nhật Hân</strong><span class="chip hot">Open</span></div><p>13 người • host đã nhập bill tăng 1</p></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h2>Kèo đã đóng gần đây</h2>
+          <div class="stack">
+            <div class="round-card"><div class="row-between"><strong>BBQ rooftop</strong><span class="chip">Closed</span></div><p>5 giao dịch • 100% đã nhận</p></div>
+            <div class="round-card"><div class="row-between"><strong>Brunch chủ nhật</strong><span class="chip">Closed</span></div><p>2 giao dịch đang chờ xác nhận</p></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+  </html>

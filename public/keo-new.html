@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tạo kèo mới</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand"><div class="brand-mark"></div><div>XepKeo <small>S2 • /keo/new</small></div></div>
+        <nav class="nav">
+          <a href="./index.html">Home</a><a class="active" href="./keo-new.html">Create</a><a href="./keo-detail.html">RSVP</a>
+        </nav>
+      </header>
+
+      <div class="grid-2">
+        <section class="panel">
+          <div class="badge">Host flow</div>
+          <h1 class="title">Tạo kèo với các tăng đã chuẩn bị sẵn</h1>
+          <p>Form ưu tiên thao tác nhanh trên mobile: điền tên kèo, thời gian, địa điểm tăng 1 rồi thêm tăng 2, tăng 3 nếu cần.</p>
+          <form class="form-grid">
+            <div class="field full">
+              <label>Tên kèo</label>
+              <input value="After work mở mood, lẩu chốt bill" />
+            </div>
+            <div class="field">
+              <label>Ngày giờ</label>
+              <input value="2026-07-02 19:30" />
+            </div>
+            <div class="field">
+              <label>Địa điểm tăng 1</label>
+              <input value="The Workshop, Q1" />
+            </div>
+            <div class="field full">
+              <label>Nhóm thời gian nhanh</label>
+              <div class="quick-picks">
+                <button type="button">Tối nay</button>
+                <button type="button">Mai sau giờ làm</button>
+                <button type="button">Cuối tuần</button>
+              </div>
+            </div>
+            <div class="field full">
+              <label>Vibe note</label>
+              <textarea>Đi nhẹ nhàng, chia bill rõ ràng, không ai phải chase tiền sau bữa.</textarea>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel">
+          <div class="section-head">
+            <h2>Các tăng dựng sẵn</h2>
+            <button class="button lime">+ Thêm tăng</button>
+          </div>
+          <div class="stack">
+            <div class="round-card">
+              <div class="row-between"><strong>Tăng 1</strong><span class="chip hot">Mặc định</span></div>
+              <div class="form-grid" style="margin-top: 12px">
+                <div class="field"><label>Tên tăng</label><input value="Cafe mở mood" /></div>
+                <div class="field"><label>Địa điểm</label><input value="The Workshop, Q1" /></div>
+              </div>
+            </div>
+            <div class="round-card">
+              <div class="row-between"><strong>Tăng 2</strong><span class="chip">Tuỳ chọn</span></div>
+              <div class="form-grid" style="margin-top: 12px">
+                <div class="field"><label>Tên tăng</label><input value="Lẩu cay cho tỉnh táo" /></div>
+                <div class="field"><label>Địa điểm</label><input value="Haidilao, Bitexco" /></div>
+              </div>
+            </div>
+            <div class="round-card">
+              <div class="row-between"><strong>Tăng 3</strong><span class="chip">Tuỳ chọn</span></div>
+              <div class="form-grid" style="margin-top: 12px">
+                <div class="field"><label>Tên tăng</label><input value="Late night chill" /></div>
+                <div class="field"><label>Địa điểm</label><input value="Acoustic Bar" /></div>
+              </div>
+            </div>
+            <div class="button-row">
+              <a class="button primary" href="./keo-detail.html">Tạo và đi tới trang kèo</a>
+              <a class="button soft" href="./index.html">Quay lại</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </body>
+  </html>

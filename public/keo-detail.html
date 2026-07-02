@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chi tiết kèo</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand"><div class="brand-mark"></div><div>XepKeo <small>S3 • /keo/K3O889</small></div></div>
+        <nav class="nav">
+          <a href="./index.html">Home</a><a href="./keo-new.html">Create</a><a class="active" href="./keo-detail.html">RSVP</a>
+          <a href="./keo-rounds.html">Split</a><a href="./keo-settlements.html">Debt</a>
+        </nav>
+      </header>
+
+      <section class="panel">
+        <div class="section-head">
+          <div>
+            <div class="badge">S3 • Điểm danh theo từng tăng</div>
+            <h1 class="title">After work mở mood, lẩu chốt bill</h1>
+            <p>19:30 • The Workshop, Q1 • invite `K3O889` • host: Khánh</p>
+          </div>
+          <div class="button-row">
+            <button class="button soft" data-modal-open="#guestModal">Mở modal guest</button>
+            <a class="button primary" href="./keo-rounds.html">Host chia tiền</a>
+          </div>
+        </div>
+
+        <div class="tabs" data-tab-group="party">
+          <button class="active" data-tab="attendance">Điểm danh</button>
+          <button data-tab="result">Tab kết quả</button>
+        </div>
+
+        <div class="tab-pane active" data-tab-pane="party" data-name="attendance" style="margin-top: 20px">
+          <div class="grid-3">
+            <div class="round-card pending">
+              <div class="row-between"><strong>Tăng 1 • Cafe mở mood</strong><span class="chip hot">Chưa phản hồi</span></div>
+              <p>7 người đã chọn • host đang đợi thêm 5 người</p>
+              <div class="round-actions">
+                <button class="going">Đi luôn</button>
+                <button class="late">Đến muộn</button>
+                <button class="nope">Không đi</button>
+              </div>
+              <div class="avatars" style="margin-top: 14px">
+                <div class="avatar">K</div><div class="avatar">L</div><div class="avatar">P</div><div class="avatar">H</div><div class="avatar">+3</div>
+              </div>
+            </div>
+            <div class="round-card">
+              <div class="row-between"><strong>Tăng 2 • Lẩu cay</strong><span class="chip">Đã chọn đi</span></div>
+              <p>5 người đã điền. Trạng thái của bạn: đi.</p>
+              <div class="round-actions">
+                <button class="going">Đi luôn</button>
+                <button class="late">Đến muộn</button>
+                <button class="nope">Không đi</button>
+              </div>
+              <div class="avatars" style="margin-top: 14px">
+                <div class="avatar">T</div><div class="avatar">Q</div><div class="avatar">M</div><div class="avatar">A</div><div class="avatar">+1</div>
+              </div>
+            </div>
+            <div class="round-card">
+              <div class="row-between"><strong>Tăng 3 • Acoustic</strong><span class="chip">Late crowd</span></div>
+              <p>2 người chọn đến muộn, 4 người chưa quyết.</p>
+              <div class="round-actions">
+                <button class="going">Đi luôn</button>
+                <button class="late">Đến muộn</button>
+                <button class="nope">Không đi</button>
+              </div>
+              <div class="avatars" style="margin-top: 14px">
+                <div class="avatar">J</div><div class="avatar">B</div><div class="avatar">?</div>
+              </div>
+            </div>
+          </div>
+          <div class="section-head" style="margin-top: 20px">
+            <div class="section-note">Polling 3-5 giây để cập nhật ai đã phản hồi.</div>
+            <button class="button secondary">Nhắc người chưa trả lời</button>
+          </div>
+        </div>
+
+        <div class="tab-pane" data-tab-pane="party" data-name="result" style="margin-top: 20px">
+          <div class="result-card">
+            <h3>Tab kết quả trong trang chi tiết</h3>
+            <p>Sau khi host đóng kèo, phần này chuyển thành snapshot công nợ: số người, tổng tiền, giao dịch đang chờ xác nhận.</p>
+            <div class="grid-3">
+              <div class="metric"><h3>Tổng bill</h3><strong>8.240.000đ</strong></div>
+              <div class="metric"><h3>Giao dịch</h3><strong>5</strong></div>
+              <div class="metric"><h3>Tiến độ</h3><strong>3/5</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="modal" id="guestModal">
+      <div class="modal-card">
+        <div class="section-head">
+          <div>
+            <div class="badge">S4 • Guest overlay</div>
+            <h2>Nhập email để vào kèo</h2>
+          </div>
+          <button class="button soft" data-modal-close>Đóng</button>
+        </div>
+        <div class="stack">
+          <div class="field"><label>Email</label><input value="linh.genz@email.com" /></div>
+          <div class="field"><label>Tên hiển thị</label><input value="Linhh" /></div>
+          <div class="route-box">Trường hợp guest cũ không có local storage: gửi magic link. Email registered: báo đăng nhập chuẩn.</div>
+          <button class="button primary">Tiếp tục vào kèo</button>
+        </div>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+  </html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kết quả và công nợ</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand"><div class="brand-mark"></div><div>XepKeo <small>S6 • /settlements</small></div></div>
+        <nav class="nav">
+          <a href="./keo-rounds.html">Split</a><a class="active" href="./keo-settlements.html">Debt</a><a href="./keo-result.html">Share</a>
+        </nav>
+      </header>
+
+      <div class="payments-grid">
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <div class="badge">Settlement summary</div>
+              <h1 class="title">Ai cần chuyển cho ai</h1>
+            </div>
+            <button class="button secondary">Mở lại kèo</button>
+          </div>
+          <div class="grid-3">
+            <div class="metric"><h3>Tổng kèo</h3><strong>8.240.000đ</strong></div>
+            <div class="metric"><h3>Giao dịch tối ưu</h3><strong>5</strong></div>
+            <div class="metric"><h3>Tiến độ</h3><strong>60%</strong></div>
+          </div>
+          <div class="table-wrap" style="margin-top: 18px">
+            <table>
+              <thead>
+                <tr><th>Người trả</th><th>Người nhận</th><th>Số tiền</th><th>Trạng thái</th><th></th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Quân</td><td>Khánh</td><td>412.000đ</td><td>Chưa trả</td><td><button class="button soft" data-drawer-open="#qrDrawer">QR</button></td></tr>
+                <tr><td>Mai</td><td>Linh</td><td>1.520.000đ</td><td>Đã chuyển</td><td><button class="button soft">Đã nhận</button></td></tr>
+                <tr><td>Bình</td><td>Khánh</td><td>733.000đ</td><td>Đã nhận</td><td><button class="button soft">Xem</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Bảng công nợ cá nhân</h2>
+          <div class="stack">
+            <div class="pay-card">
+              <div class="row-between"><strong>Khánh</strong><span class="chip hot">Nhận 2.140.000đ</span></div>
+              <p>Đã ứng tiền 3 tăng và hiện là creditor chính.</p>
+            </div>
+            <div class="pay-card">
+              <div class="row-between"><strong>Linh</strong><span class="chip">Nhận 1.520.000đ</span></div>
+              <p>Có contribution assigned và ứng trước một phần.</p>
+            </div>
+            <div class="pay-card">
+              <div class="row-between"><strong>Quân</strong><span class="chip">Trả 412.000đ</span></div>
+              <p>Nút “Đã chuyển” nổi bật khi người dùng là debtor.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="drawer panel" id="qrDrawer">
+      <div class="section-head">
+        <div>
+          <div class="badge">S7 • QR thanh toán</div>
+          <h3>Quân chuyển cho Khánh</h3>
+        </div>
+        <button class="button soft" data-drawer-close>Đóng</button>
+      </div>
+      <div class="qr-box"></div>
+      <div class="stack" style="margin-top: 16px">
+        <div class="metric"><h3>Số tiền</h3><strong>412.000đ</strong></div>
+        <div class="route-box">Nếu người nhận chưa có STK/QR, phần này chuyển sang trạng thái nhắc bổ sung thông tin.</div>
+        <div class="button-row">
+          <button class="button primary">Đã chuyển</button>
+          <button class="button soft">Copy STK</button>
+        </div>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+  </html>

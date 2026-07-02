@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/keo/new", "destination": "/keo-new.html" },
+    { "source": "/keo/:inviteCode", "destination": "/keo-detail.html" },
+    { "source": "/keo/:inviteCode/rounds", "destination": "/keo-rounds.html" },
+    { "source": "/keo/:inviteCode/settlements", "destination": "/keo-settlements.html" },
+    { "source": "/keo/:inviteCode/result", "destination": "/keo-result.html" },
+    { "source": "/auth", "destination": "/auth.html" },
+    { "source": "/account", "destination": "/account.html" },
+    { "source": "/dashboard", "destination": "/dashboard.html" }
+  ]
+}
